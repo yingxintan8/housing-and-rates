@@ -56,7 +56,7 @@ const housingSpec = {
             "title": "City",
             "scale":{
                 "domain": ["Bellevue", "Everett", "Kent", "Seattle", "Spokane", "Spokane Valley", "Tacoma", "Vancouver"],
-                "range":["#E0457B", "#1B4079", "#39FF14","#CBDF90", "#160402ff","#c21212ff","#2a11d0ff","#e90a97ff"]
+                "range":["#E0457B", "#1B4079", "#39FF14","#0b8bcbc5", "#160402ff","#c21212ff","#2a11d0ff","#e90a97ff"]
             },
             "legend": {
                 "orient": "bottom",
