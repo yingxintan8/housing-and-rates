@@ -44,8 +44,11 @@ const housingSpec = {
             "field": "priceMillions",
             "type": "quantitative",
             "title": "Housing Price (Millions of $)",
-            "scale": {"type": "log", "domain": [0.15, 2]},
-            "axis": {"format": ".2f"}
+            "scale": {"type": "log", "domain": [0.15, 1.6]},
+            "axis": {
+                "format": ".2f",
+                "values": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.5]
+            }
         },
         "color": {
             "field": "city",
