@@ -30,6 +30,18 @@ const housingSpec = {
         "point": true
     },
 
+    "params": [
+        {
+            "name": "hover", 
+            "select": {
+                "type": "point", 
+                "fields": ["city"],
+                "on": "mouseover",
+                "clear": "mouseout",
+                "toggle": false
+            }}
+    ],
+
     "encoding": {
         "x": {
             "field": "parsedDate",
@@ -62,6 +74,13 @@ const housingSpec = {
                 "orient": "bottom",
                 "direction": "horizontal",
             }
+        },
+        "opacity": {
+            "condition": {
+                "param": "hover",
+                "value": 1
+            },
+            "value": 0.2
         },
         "tooltip": [
             {
@@ -119,6 +138,18 @@ const mortgageSpec = {
         "point": true
     },
 
+    "params": [
+        {
+            "name": "hover", 
+            "select": {
+                "type": "point", 
+                "fields": ["rateType"],
+                "on": "mouseover",
+                "clear": "mouseout",
+                "toggle": false
+            }}
+    ],
+
     "encoding": {
         "x": {
             "field": "parsedDate",
@@ -147,6 +178,13 @@ const mortgageSpec = {
                 "orient": "bottom",
                 "direction": "horizontal"
             }
+        },
+        "opacity": {
+            "condition": {
+                "param": "hover",
+                "value": 1
+            },
+            "value": 0.2
         },
         "tooltip": [
             {
@@ -178,8 +216,8 @@ async function init() {
         {"name": "selectedRateTypes", "value": ["US_30_yr_FRM", "US_15_yr_FRM"]}
     ];
 
-    housingSpec.params = params.map(p => ({...p}));
-    mortgageSpec.params = params.map(p => ({...p}));
+    housingSpec.params = [...params.map(p => ({...p})), ...housingSpec.params || []];
+    mortgageSpec.params = [...params.map(p => ({...p})), ...mortgageSpec.params || []];
 
     const [housingResult, mortgageResult] = await Promise.all([
         vegaEmbed("#housing-chart", housingSpec, {actions: false}),
