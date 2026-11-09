@@ -44,12 +44,17 @@ const housingSpec = {
             "field": "priceMillions",
             "type": "quantitative",
             "title": "Housing Price (Millions of $)",
+            "scale": {"type": "log", "domain": [0.15, 2]},
             "axis": {"format": ".2f"}
         },
         "color": {
             "field": "city",
             "type": "nominal",
             "title": "City",
+            "scale":{
+                "domain": ["Bellevue", "Everett", "Kent", "Seattle", "Spokane", "Spokane Valley", "Tacoma", "Vancouver"],
+                "range":["#E0457B", "#1B4079", "#39FF14","#CBDF90", "#160402ff","#c21212ff","#2a11d0ff","#e90a97ff"]
+            },
             "legend": {
                 "orient": "bottom",
                 "direction": "horizontal",
