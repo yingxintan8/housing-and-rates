@@ -139,6 +139,10 @@ const mortgageSpec = {
             "field": "rateType",
             "type": "nominal",
             "title": "Mortgage Type",
+            "scale":{
+                "domain": ["US_30_yr_FRM", "US_15_yr_FRM"],
+                "range":["#19c63bff", "#ae0eacff"]
+            },
             "legend": {
                 "orient": "bottom",
                 "direction": "horizontal"
