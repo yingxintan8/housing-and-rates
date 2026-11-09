@@ -24,11 +24,16 @@
 
 <body>
   <header>
-    <h1><a href=".">housing-and-rates</a></h1>
+    <h1><a href="." style="color: black;">housing-and-rates</a></h1>
 
     <p>
       <strong>Team Members</strong>: Liu, Athena, Cai, Shaozhong, Tan, Yingxin
     </p>
+    <br>
+    <br>
+    <h2 style = "color: purple">
+      How have mortgage rates affected housing prices across the eight largest cities by population in Washington state from 2015 to 2025?
+    </h2>
   </header>
 
   <main style="display: grid; max-width: 1200px; margin: 0 auto; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; align-items: start;">
@@ -42,18 +47,18 @@
 
         <div style="margin-top: 12px;">
           <label for="start-year">Start Year: <strong id="start-year-value">2015</strong></label>
-          <input id="start-year" type="range" min="2015" max="2024" value="2015" step="1" style="width: 100%;"/>
+          <input id="start-year" type="range" min="2015" max="2024" value="2015" step="1" style="width: 100%; accent-color: purple"/>
         </div>
 
         <div style="margin-top: 12px;">
           <label for="end-year">End Year: <strong id="end-year-value">2025</strong></label>
-          <input id="end-year" type="range" min="2016" max="2025" value="2025" step="1" style="width: 100%;"/>
+          <input id="end-year" type="range" min="2016" max="2025" value="2025" step="1" style="width: 100%; accent-color: purple"/>
         </div>
       </section>
 
       <section style="margin-bottom: 28px;">
         <h3>Housing Price: Cities</h3>
-        <div id="city-filters" style="margin-top: 12px;">
+        <div id="city-filters" style="margin-top: 12px; accent-color: purple">
           <p>Loading cities...</p>
         </div>
       </section>
@@ -61,12 +66,12 @@
       <section>
         <h3>Mortgage Rate</h3>
         <div style="margin-top: 12px;">
-          <label style="display: block; margin-bottom: 8px;">
+          <label style="display: block; margin-bottom: 8px; accent-color: purple">
             <input type="checkbox" id="rate-30" checked />
             30-Year FRM
           </label>
 
-          <label style="display: block;">
+          <label style="display: block; accent-color: purple">
             <input type="checkbox" id="rate-15" checked />
             15-Year FRM
           </label>
@@ -84,8 +89,19 @@
       </div>
     </section>
   </main>
+  <br>
+  <footer style="text-align: left;">
+    <p> Data Source:</p>
+    <p>
+      <a href="https://www.zillow.com/research/data/">Zillow Housing Prices Data</a>
+      <br>
+      <a href="https://www.freddiemac.com/pmms?gad_source=1&gad_campaignid=24399880790&gbraid=0AAAAA-zPkSqpTWNKIXtWa7XfYKcfwusMc&gclid=CjwKCAjwuobXBhBXEiwAYUaIlTvL2NaChM3bPJ3iKqH92Jr_w_hEeja464NBUo_C80yibVB84GKDhBoCXawQAvD_BwE">US Mortgage Rates Data</a>
+      <br>
+    </p>
+  </footer>
 
   <footer>
+    <p>Data Source: </p>
     <p>
       <a href="https://gitlab.cs.washington.edu/cse442/26au/a3/housing-and-rates">Repository</a>
       <br>
