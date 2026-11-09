@@ -35,6 +35,9 @@ const housingSpec = {
             "field": "parsedDate",
             "type": "temporal",
             "title": "Date",
+            "scale":{
+                "domain": ["2015-01-01", "2025-12-31"]
+            },
             "axis": {"format": "%Y", "tickCount": {"interval": "year", "step": 1}}
         },
         "y": {
@@ -113,6 +116,9 @@ const mortgageSpec = {
             "field": "parsedDate",
             "type": "temporal",
             "title": "Date",
+            "scale":{
+                "domain": ["2015-01-01", "2025-12-31"]
+            },
             "axis": {"format": "%Y", "tickCount": {"interval": "year", "step": 1}}
         },
         "y": {
