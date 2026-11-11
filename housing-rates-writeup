@@ -1,16 +1,34 @@
-Our visualization explores how mortgage rates have affected housing prices in the eight largest cities 
-by population in Washington state from 2015-2025. After a steady decrease in fixed-rate mortgages 
-from the end of 2019, from the beginning of 2022, there is a sharp increase in fixed-rate mortgages 
-and a small drop in the middle of the year which is when each of the eight largest cities by population 
-in Washington state had it's highest typical housing price.
-Since our data was quantitative that changed over time we decided the best way to visualize it was to use 
-line plots to track trends and easily compare cities and 15-year and 30-year fixed-rate mortgages. We 
-added a filter section so the user can select which cities' data they want to compare and also which type 
-of fixed-rate mortgage they want to see. The user can also adjust the time frame that is being shown in the 
-visualizations which can change the trends of the line plots. On each line plot, each dot represents one
+Our visualization explores how mortgage rates and housing prices have changed across the eight largest 
+cities by population in Washington state from 2015 to 2025, with a particular focus on the periods 
+before and after the Covid-19 pandemic. From 2015 through the end of 2018, mortgage rates fluctuated 
+while housing prices continued to increase steadily. After mortgage rates peaked in October 2018, 
+they began a general downward trend that continued through the end of 2021. However, beginning in 
+2022, mortgage rates increased sharply, while housing prices across all eight cities reached their 
+highest typical values around the middle of that year. By comparing these trends, our visualization 
+allows viewers to see how changes in mortgage rates corresponded with changes in housing prices 
+throughout the decade, particularly during the significant shifts in the housing market surrounding 
+the pandemic.
+Since our data was quantitative that changed over time, we chose two stacked line charts to illustrate 
+the impact of mortgage rates on home prices in eight major Washington cities between 2015 and 2025.
+Since housing prices and mortgage interest rates are expressed in different units, we decided it would
+be best to have two separate line charts. To address the issue of overlapping line graphs due to the 
+very similar housing prices in some cities, we used a logarithmic scale for the y-axis of housing 
+prices and manually adjusted the color scheme. We added a filter section that includes a dynamic year 
+slider as well as city and mortgage rate type selection, allowing users to select specific time 
+frames, cities, and mortgage rate type. On each line plot, each dot represents one
 month. For the housing prices visualization, hovering over a dot will show the city name, date, and 
 housing price in millions. In the mortgage rate visualization, each dot shows the date, type of mortgage,
-and the mortgage rate. We chose to use colors distinct from each other so the user can easily tell which
-city or mortgage type they are looking at.
-For our housing prices data we used the ZHVI All Homes (SFR, Condo/Co-op) Time-Series, Smoothed,
-Seasonally-Adjusted, city data from Zillow. We used the mortgage rates data from Freddie Mac.
+and the mortgage interest rate. By incorporating tooltips, users can access specific housing price or 
+mortgage rate values ​​for any given month between 2015 and 2025. The dataset used for this project 
+consists of monthly average housing price data for U.S. cities, provided by Zillow, and weekly mortgage
+rate data for the United States, published by Freddie Mac. We filtered the data to include only the 
+eight most populous cities in Washington State and selected data from January 2015 to December 2025. 
+To align the weekly mortgage rate data with the monthly time series, we aggregated the weekly observations 
+into monthly averages. Additionally, the mortgage rate data were rounded to two decimal places, while 
+housing prices were rounded to the nearest whole number.
+One alternative we considered was to plot both mortgage rates and housing prices on the same line chart,
+sharing a common set of axes. However, since the units of the two are not on the same order of magnitude, 
+if they are forced to share the same y-axis, the mortgage rate curve will become a nearly straight line, 
+which will mislead users into thinking that the mortgage rate has not changed at all over the past ten years. 
+Therefore, we opted for two stacked line charts instead.
+
