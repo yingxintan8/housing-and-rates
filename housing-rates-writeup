@@ -8,6 +8,7 @@ highest typical values around the middle of that year. By comparing these trends
 allows viewers to see how changes in mortgage rates corresponded with changes in housing prices 
 throughout the decade, particularly during the significant shifts in the housing market surrounding 
 the pandemic.
+
 Since our data was quantitative that changed over time, we chose two stacked line charts to illustrate 
 the impact of mortgage rates on home prices in eight major Washington cities between 2015 and 2025.
 Since housing prices and mortgage interest rates are expressed in different units, we decided it would
@@ -26,9 +27,14 @@ eight most populous cities in Washington State and selected data from January 20
 To align the weekly mortgage rate data with the monthly time series, we aggregated the weekly observations 
 into monthly averages. Additionally, the mortgage rate data were rounded to two decimal places, while 
 housing prices were rounded to the nearest whole number.
+
 One alternative we considered was to plot both mortgage rates and housing prices on the same line chart,
 sharing a common set of axes. However, since the units of the two are not on the same order of magnitude, 
 if they are forced to share the same y-axis, the mortgage rate curve will become a nearly straight line, 
 which will mislead users into thinking that the mortgage rate has not changed at all over the past ten years. 
 Therefore, we opted for two stacked line charts instead.
 
+Athena: Responsibilities included cleaning housing price data, web testing, and co-authoring the write-up.
+Yingxin: Responsibilities included cleaning mortgage data, configuring axes and log scales, implementing highlight interaction, customizing color schemes, and co-authoring the write-up.
+Shaozhong: Responsibilities included line chart implementations, developing the initial interactive features, component arrangement, and overall webpage layout.
+We spent about 16 hours developing the application, with the line chart visualization and design implementations taking the most time.
