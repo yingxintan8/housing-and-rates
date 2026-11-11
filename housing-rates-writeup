@@ -35,6 +35,9 @@ which will mislead users into thinking that the mortgage rate has not changed at
 Therefore, we opted for two stacked line charts instead.
 
 Athena: Responsibilities included cleaning housing price data, web testing, and co-authoring the write-up.
-Yingxin: Responsibilities included cleaning mortgage data, configuring axes and log scales, implementing highlight interaction, customizing color schemes, and co-authoring the write-up.
-Shaozhong: Responsibilities included line chart implementations, developing the initial interactive features, component arrangement, and overall webpage layout.
-We spent about 16 hours developing the application, with the line chart visualization and design implementations taking the most time.
+Yingxin: Responsibilities included cleaning mortgage data, configuring axes and log scales, implementing 
+highlight interaction, customizing color schemes, and co-authoring the write-up.
+Shaozhong: Responsibilities included line chart implementations, developing the initial interactive 
+features, component arrangement, and overall webpage layout.
+We spent about 16 hours developing the application, with the line chart visualization and design 
+implementations taking the most time.
