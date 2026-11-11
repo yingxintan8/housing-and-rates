@@ -1,1 +1,16 @@
-Our visualization answers how mortgage rates have affected housing prices in the eight largest cities by population in Washington state from 2015-2025. After a steady decrease in fixed-rate mortgages from the end of 2019, from the beginning of 2022, there is a sharp increase in fixed-rate mortgages and a small drop in the middle of the year which is when each of the eight largest cities by population in Washington state had it's highest median housing price.
+Our visualization explores how mortgage rates have affected housing prices in the eight largest cities 
+by population in Washington state from 2015-2025. After a steady decrease in fixed-rate mortgages 
+from the end of 2019, from the beginning of 2022, there is a sharp increase in fixed-rate mortgages 
+and a small drop in the middle of the year which is when each of the eight largest cities by population 
+in Washington state had it's highest typical housing price.
+Since our data was quantitative that changed over time we decided the best way to visualize it was to use 
+line plots to track trends and easily compare cities and 15-year and 30-year fixed-rate mortgages. We 
+added a filter section so the user can select which cities' data they want to compare and also which type 
+of fixed-rate mortgage they want to see. The user can also adjust the time frame that is being shown in the 
+visualizations which can change the trends of the line plots. On each line plot, each dot represents one
+month. For the housing prices visualization, hovering over a dot will show the city name, date, and 
+housing price in millions. In the mortgage rate visualization, each dot shows the date, type of mortgage,
+and the mortgage rate. We chose to use colors distinct from each other so the user can easily tell which
+city or mortgage type they are looking at.
+For our housing prices data we used the ZHVI All Homes (SFR, Condo/Co-op) Time-Series, Smoothed,
+Seasonally-Adjusted, city data from Zillow. We used the mortgage rates data from Freddie Mac.
